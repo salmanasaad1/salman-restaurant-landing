@@ -8,6 +8,8 @@ Next.js 15 (App Router), TypeScript, Tailwind CSS, and Framer Motion.
 ![Tailwind](https://img.shields.io/badge/Tailwind-3-38BDF8)
 ![License](https://img.shields.io/badge/license-MIT-D4AF37)
 
+![screenshot](./screenshot.png)
+
 ## Getting started
 
 ```bash
